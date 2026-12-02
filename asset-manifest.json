@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-DbEQyOiF.js",
+    "file": "assets/index-DvsufCIC.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -28,7 +28,7 @@
     ]
   },
   "src/analytics/weeklyBrowser.ts": {
-    "file": "assets/weeklyBrowser-DgnhCXn7.js",
+    "file": "assets/weeklyBrowser-DRCBzDHk.js",
     "name": "weeklyBrowser",
     "src": "src/analytics/weeklyBrowser.ts",
     "isDynamicEntry": true,
