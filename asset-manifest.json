@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-C96xunCL.js",
+    "file": "assets/index-COM-cknl.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -8,7 +8,7 @@
       "src/analytics/weeklyBrowser.ts"
     ],
     "css": [
-      "assets/index-2Wp7J474.css"
+      "assets/index-s05-LJDe.css"
     ],
     "assets": [
       "assets/home-start-BIFRqCWK.mp3",
@@ -28,7 +28,7 @@
     ]
   },
   "src/analytics/weeklyBrowser.ts": {
-    "file": "assets/weeklyBrowser-DVv6NdJE.js",
+    "file": "assets/weeklyBrowser-De8EsR9L.js",
     "name": "weeklyBrowser",
     "src": "src/analytics/weeklyBrowser.ts",
     "isDynamicEntry": true,
