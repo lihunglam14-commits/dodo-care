@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "file": "assets/index-BCumUGVT.js",
+    "file": "assets/index-jG6YkVJ4.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-D2gUW1v0.css"
+      "assets/index-DUErnWUa.css"
     ],
     "assets": [
       "assets/home-start-BIFRqCWK.mp3",
@@ -22,26 +22,16 @@
       "assets/dodo-num-700-C0f2E6qT.woff2",
       "assets/dodo-num-800-CxmodYHM.woff2",
       "assets/grain-C3nM8G1g.png",
-      "assets/guide-panda-CKPIxYfS.png",
-      "assets/guide-penguin-B8FfXOC8.png",
-      "assets/guide-sloth-Lbe0QnfG.png"
+      "assets/activity-guides-DKR-sZh-.png"
     ]
+  },
+  "src/assets/brand/activity-guides.png": {
+    "file": "assets/activity-guides-DKR-sZh-.png",
+    "src": "src/assets/brand/activity-guides.png"
   },
   "src/assets/brand/dodo-logo.png": {
     "file": "assets/dodo-logo-DON0URkt.png",
     "src": "src/assets/brand/dodo-logo.png"
-  },
-  "src/assets/brand/guide-panda.png": {
-    "file": "assets/guide-panda-CKPIxYfS.png",
-    "src": "src/assets/brand/guide-panda.png"
-  },
-  "src/assets/brand/guide-penguin.png": {
-    "file": "assets/guide-penguin-B8FfXOC8.png",
-    "src": "src/assets/brand/guide-penguin.png"
-  },
-  "src/assets/brand/guide-sloth.png": {
-    "file": "assets/guide-sloth-Lbe0QnfG.png",
-    "src": "src/assets/brand/guide-sloth.png"
   },
   "src/assets/fonts/dodo-num-700.woff2": {
     "file": "assets/dodo-num-700-C0f2E6qT.woff2",
