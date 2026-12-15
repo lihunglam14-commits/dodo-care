@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" fill="none">
+  <defs>
+    <linearGradient id="p-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="78%" stop-color="#FAF1E4"/>
+      <stop offset="100%" stop-color="#EFE2CF"/>
+    </linearGradient>
+    <linearGradient id="p-dark" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#5B463B"/>
+      <stop offset="100%" stop-color="#3E2D24"/>
+    </linearGradient>
+    <radialGradient id="p-blush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F69D8B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F69D8B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Playful waving sparkles -->
+  <g stroke="#FFF8E7" stroke-width="5.5" stroke-linecap="round">
+    <path d="M40 94 L25 84"/>
+    <path d="M49 78 L42 62"/>
+    <path d="M64 73 L66 59"/>
+  </g>
+
+  <!-- Body peeking from bottom -->
+  <path d="M80 190 C84 148 110 132 146 132 C182 132 208 148 212 190 Z" fill="url(#p-fur)" stroke="#3D2B21" stroke-width="6.5" stroke-linejoin="round"/>
+  <!-- Cute dark shoulder band -->
+  <path d="M86 164 C112 152 178 152 206 164 L211 190 H81 Z" fill="url(#p-dark)" stroke="#3D2B21" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Creamy belly patch -->
+  <ellipse cx="147" cy="186" rx="42" ry="22" fill="url(#p-fur)" stroke="#3D2B21" stroke-width="5.5"/>
+
+  <!-- Waving left arm -->
+  <path d="M98 182 C75 170 50 144 43 122 C37 104 49 91 65 95 C79 98 88 112 96 130 L114 154" fill="url(#p-dark)" stroke="#3D2B21" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Soft pink paw pads on waving hand -->
+  <ellipse cx="64" cy="117" rx="8.5" ry="7" transform="rotate(-22 64 117)" fill="#F3B0A1"/>
+  <circle cx="53" cy="107" r="4" fill="#F3B0A1"/>
+  <circle cx="63" cy="103" r="4" fill="#F3B0A1"/>
+  <circle cx="73" cy="108" r="3.8" fill="#F3B0A1"/>
+
+  <!-- Round ears -->
+  <circle cx="96" cy="48" r="24" fill="url(#p-dark)" stroke="#3D2B21" stroke-width="6.5"/>
+  <circle cx="98" cy="51" r="10" fill="#735A4D" opacity="0.55"/>
+  <circle cx="198" cy="56" r="24" fill="url(#p-dark)" stroke="#3D2B21" stroke-width="6.5"/>
+  <circle cx="195" cy="59" r="10" fill="#735A4D" opacity="0.55"/>
+
+  <!-- Plump head -->
+  <path d="M77 95 C75 56 105 32 148 34 C191 36 218 62 214 102 C210 137 181 155 144 154 C105 153 79 132 77 95 Z" fill="url(#p-fur)" stroke="#3D2B21" stroke-width="6.5" stroke-linejoin="round"/>
+  <!-- Soft top head highlight -->
+  <path d="M110 47 C130 40 162 41 180 51" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Iconic soft panda eye patches -->
+  <ellipse cx="117" cy="96" rx="18" ry="15" transform="rotate(-18 117 96)" fill="url(#p-dark)"/>
+  <ellipse cx="176" cy="100" rx="18" ry="15" transform="rotate(18 176 100)" fill="url(#p-dark)"/>
+
+  <!-- Bright expressive eyes + crisp catchlights -->
+  <circle cx="120" cy="94" r="6.2" fill="#231712"/>
+  <circle cx="122.4" cy="91.5" r="2.4" fill="#FFFFFF"/>
+  <circle cx="118.2" cy="96.5" r="1.1" fill="#FFFFFF" opacity="0.8"/>
+
+  <circle cx="173" cy="98" r="6.2" fill="#231712"/>
+  <circle cx="175.4" cy="95.5" r="2.4" fill="#FFFFFF"/>
+  <circle cx="171.2" cy="100.5" r="1.1" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Rosy blush cheeks -->
+  <ellipse cx="97" cy="113" rx="16" ry="10.5" fill="url(#p-blush)"/>
+  <ellipse cx="193" cy="117" rx="16" ry="10.5" fill="url(#p-blush)"/>
+
+  <!-- Cute nose and happy smile -->
+  <ellipse cx="146" cy="106" rx="7.5" ry="5" fill="#3D2B21"/>
+  <ellipse cx="144" cy="104.5" rx="2.2" ry="1.2" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M135 113 C138 121 145 121 146 113 C147 121 154 121 157 113" stroke="#3D2B21" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right resting paw peeking neatly at bottom -->
+  <path d="M167 167 C167 154 180 147 194 149 C208 151 217 160 214 173 C211 184 198 187 184 185 C173 183 167 177 167 167 Z" fill="url(#p-dark)" stroke="#3D2B21" stroke-width="6"/>
+  <path d="M179 162 C185 157 196 157 202 162" stroke="#735A4D" stroke-width="3.5" stroke-linecap="round" opacity="0.6"/>
+</svg>
