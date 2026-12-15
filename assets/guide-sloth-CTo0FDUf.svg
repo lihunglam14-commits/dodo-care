@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 195" fill="none">
+  <defs>
+    <linearGradient id="sl-fur" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#C19471"/>
+      <stop offset="65%" stop-color="#A67A5B"/>
+      <stop offset="100%" stop-color="#8B6246"/>
+    </linearGradient>
+    <linearGradient id="sl-face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBF1"/>
+      <stop offset="100%" stop-color="#F4E6CE"/>
+    </linearGradient>
+    <linearGradient id="sl-mask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7B5641"/>
+      <stop offset="100%" stop-color="#614231"/>
+    </linearGradient>
+    <radialGradient id="sl-blush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59B88" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F59B88" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Playful sparkles top-left -->
+  <g stroke="#FFF8E7" stroke-width="5.2" stroke-linecap="round">
+    <path d="M52 75 L38 66"/>
+    <path d="M62 59 L55 44"/>
+    <path d="M77 52 L78 39"/>
+  </g>
+
+  <!-- Soft body & shoulders -->
+  <path d="M64 190 C68 148 92 128 136 128 C182 128 208 148 212 190 Z" fill="url(#sl-fur)" stroke="#3D2B21" stroke-width="6.5" stroke-linejoin="round"/>
+
+  <!-- Round sloth head with cute little top hair tuft -->
+  <path d="M71 96 C69 60 95 36 135 35 C140 24 150 22 153 31 C160 25 168 30 165 39 C198 47 216 74 211 107 C206 139 178 156 139 155 C98 154 73 132 71 96 Z" fill="url(#sl-fur)" stroke="#3D2B21" stroke-width="6.5" stroke-linejoin="round"/>
+  <!-- Soft forehead highlight -->
+  <path d="M105 49 C124 42 152 43 172 52" stroke="#D9B494" stroke-width="4.5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Warm creamy face oval -->
+  <path d="M84 102 C83 74 107 58 141 60 C176 62 198 79 195 107 C192 133 169 147 139 146 C106 145 85 130 84 102 Z" fill="url(#sl-face)"/>
+
+  <!-- Iconic sloth mocha eye patches -->
+  <path d="M85 95 C92 84 114 82 124 91 C129 96 126 108 114 111 C102 114 88 109 85 95 Z" fill="url(#sl-mask)"/>
+  <path d="M194 99 C188 87 167 84 156 93 C151 98 154 110 165 113 C177 116 190 112 194 99 Z" fill="url(#sl-mask)"/>
+
+  <!-- Happy gentle eyes (bright dot eyes with catchlights for super-clear friendly expression) -->
+  <circle cx="110" cy="97" r="5.5" fill="#231610"/>
+  <circle cx="112" cy="95" r="2.1" fill="#FFFFFF"/>
+  <circle cx="169" cy="100" r="5.5" fill="#231610"/>
+  <circle cx="171" cy="98" r="2.1" fill="#FFFFFF"/>
+
+  <!-- Rosy cheeks -->
+  <ellipse cx="99" cy="116" rx="14.5" ry="9.5" fill="url(#sl-blush)"/>
+  <ellipse cx="180" cy="119" rx="14.5" ry="9.5" fill="url(#sl-blush)"/>
+
+  <!-- Cute nose and gentle smile -->
+  <ellipse cx="140" cy="104" rx="7.5" ry="5" fill="#463024"/>
+  <ellipse cx="138" cy="102.5" rx="2.2" ry="1.2" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M128 113 C133 121 147 121 152 113" stroke="#3D2B21" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Crisp Open Community & Resource Map/Guide held neatly at bottom -->
+  <g transform="translate(46 132)">
+    <!-- Folded 3-panel community resource guide/map -->
+    <path d="M6 52 L22 10 L62 18 L108 8 L148 18 L138 56 L98 52 L54 58 Z" fill="#FFFDF7" stroke="#3D2B21" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Soft pastel district/park map zones -->
+    <path d="M25 16 L59 23 L52 53 L14 48 Z" fill="#CBEBD8"/>
+    <path d="M64 23 L105 14 L96 47 L58 53 Z" fill="#E3F4EA"/>
+    <path d="M109 14 L142 22 L134 51 L101 47 Z" fill="#CBEBD8"/>
+    <!-- Crisp cream road ribbons -->
+    <path d="M18 35 L60 32 L103 39 L138 32" stroke="#FFFDF7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M59 19 L54 54 M106 10 L98 49" stroke="#3D2B21" stroke-width="2.8" opacity="0.28"/>
+    <!-- Coral location pin with cream dot -->
+    <path d="M82 6 C72 6 65 13 65 22 C65 34 82 47 82 47 C82 47 99 34 99 22 C99 13 92 6 82 6 Z" fill="#F06A57" stroke="#3D2B21" stroke-width="4.5" stroke-linejoin="round"/>
+    <circle cx="82" cy="21" r="6" fill="#FFFDF7"/>
+  </g>
+
+  <!-- Both cute sloth paws resting neatly over the top of the guide -->
+  <g fill="url(#sl-fur)" stroke="#3D2B21" stroke-width="5.2" stroke-linejoin="round">
+    <path d="M66 144 C66 132 82 126 96 131 C106 135 107 148 97 154 C87 159 66 155 66 144 Z"/>
+    <path d="M161 151 C161 139 176 133 190 137 C201 140 202 153 192 159 C182 164 161 161 161 151 Z"/>
+  </g>
+  <!-- Cute tiny cream claws -->
+  <g stroke="#FFF6E5" stroke-width="3.2" stroke-linecap="round">
+    <path d="M77 149 L79 143 M86 151 L88 144 M95 149 L96 143"/>
+    <path d="M170 154 L172 148 M179 156 L181 149 M188 155 L189 149"/>
+  </g>
+</svg>
