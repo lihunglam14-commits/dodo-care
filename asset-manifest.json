@@ -1,19 +1,16 @@
 {
   "index.html": {
-    "file": "assets/index-jG6YkVJ4.js",
+    "file": "assets/index-CCp5ZZMs.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-DUErnWUa.css"
+      "assets/index-DxUn7HLH.css"
     ],
     "assets": [
       "assets/home-start-BIFRqCWK.mp3",
       "assets/preview-CAUQoLmQ.mp3",
       "assets/dodo-logo-DON0URkt.png",
-      "assets/penguin-2d-CJlYVr6y.png",
-      "assets/sloth-2d-fPWGYavQ.png",
-      "assets/panda-2d-CWgjL5fe.png",
       "assets/jockey-club-smart-teens-DUL6lxZn.svg",
       "assets/lumos-BZgGEPGk.png",
       "assets/jockey-club-charities-trust-CeZcf82E.svg",
@@ -21,7 +18,6 @@
       "assets/dodo-round-tc-Dnp5WuEk.woff2",
       "assets/dodo-num-700-C0f2E6qT.woff2",
       "assets/dodo-num-800-CxmodYHM.woff2",
-      "assets/grain-C3nM8G1g.png",
       "assets/activity-guides-DKR-sZh-.png"
     ]
   },
@@ -44,10 +40,6 @@
   "src/assets/fonts/dodo-round-tc.woff2": {
     "file": "assets/dodo-round-tc-Dnp5WuEk.woff2",
     "src": "src/assets/fonts/dodo-round-tc.woff2"
-  },
-  "src/assets/grain.png": {
-    "file": "assets/grain-C3nM8G1g.png",
-    "src": "src/assets/grain.png"
   },
   "src/assets/guidance-serena/home-start.mp3": {
     "file": "assets/home-start-BIFRqCWK.mp3",
@@ -72,17 +64,5 @@
   "src/assets/partners/yan-oi-tong-youth-space.svg": {
     "file": "assets/yan-oi-tong-youth-space-CDDla--p.svg",
     "src": "src/assets/partners/yan-oi-tong-youth-space.svg"
-  },
-  "src/assets/pets/panda-2d.png": {
-    "file": "assets/panda-2d-CWgjL5fe.png",
-    "src": "src/assets/pets/panda-2d.png"
-  },
-  "src/assets/pets/penguin-2d.png": {
-    "file": "assets/penguin-2d-CJlYVr6y.png",
-    "src": "src/assets/pets/penguin-2d.png"
-  },
-  "src/assets/pets/sloth-2d.png": {
-    "file": "assets/sloth-2d-fPWGYavQ.png",
-    "src": "src/assets/pets/sloth-2d.png"
   }
 }
