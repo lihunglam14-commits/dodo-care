@@ -5,25 +5,27 @@
  * 緊急停用：把整個檔案換成 scripts/sw-kill.js 的內容再發布。
  */
 // 發布時由 scripts/stamp_sw.mjs 換成這次版本的編號，令瀏覽器安裝新版並清除舊檔案
-const CACHE = 'dodo-837a89c987';
+const CACHE = 'dodo-88d7de5a88';
+// CacheStorage is shared by every app on this origin (including other Pages repos).
+// Keep legacy unscoped caches: their ownership cannot be established safely.
+const CACHE_PREFIX = `dodo:${self.registration.scope}:`;
+const CACHE_NAME = CACHE_PREFIX + CACHE;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     (async () => {
-      const cache = await caches.open(CACHE);
       const files = new Set(['./', './manifest.webmanifest', './icons/icon-192.png', './icons/apple-touch-icon.png', './icons/favicon-64.png']);
-      try {
-        const res = await fetch('./asset-manifest.json', { cache: 'no-store' });
-        const manifest = await res.json();
-        for (const chunk of Object.values(manifest)) {
-          files.add('./' + chunk.file);
-          (chunk.css ?? []).forEach((f) => files.add('./' + f));
-          (chunk.assets ?? []).forEach((f) => files.add('./' + f));
-        }
-      } catch {
-        /* 沒有清單時只儲存首頁；其他檔案會在第一次使用時儲存 */
+      const res = await fetch('./asset-manifest.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error('Cannot download the offline manifest');
+      const manifest = await res.json();
+      if (!manifest['index.html']?.isEntry || !manifest['index.html'].file) throw new Error('Missing offline app entry');
+      for (const chunk of Object.values(manifest)) {
+        files.add('./' + chunk.file);
+        (chunk.css ?? []).forEach((f) => files.add('./' + f));
+        (chunk.assets ?? []).forEach((f) => files.add('./' + f));
       }
-      await cache.addAll([...files]);
+      const cache = await caches.open(CACHE_NAME);
+      await cache.addAll([...files].map(file => new Request(new URL(file, self.registration.scope), { cache: 'reload' })));
       await self.skipWaiting();
     })(),
   );
@@ -32,7 +34,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
-      for (const key of await caches.keys()) if (key !== CACHE) await caches.delete(key);
+      for (const key of await caches.keys()) if (key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME) await caches.delete(key);
       await self.clients.claim();
     })(),
   );
@@ -43,19 +45,21 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  const scopePath = new URL(self.registration.scope).pathname;
+  if (!url.pathname.startsWith(scopePath)) return;
+  const path = url.pathname.slice(scopePath.length);
 
   if (req.mode === 'navigate') {
+    if (path !== '' && path !== 'index.html') return;
     event.respondWith(
       (async () => {
-        const cache = await caches.open(CACHE);
+        const cache = await caches.open(CACHE_NAME);
         try {
           const res = await Promise.race([
             fetch(req, { cache: 'no-cache' }),
             new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 4000)),
           ]);
-          // 只把網站首頁存作離線版本（例如打開 /api/ai 不會覆蓋首頁）
-          const scopePath = new URL('./', self.registration.scope).pathname;
-          if (res.ok && (url.pathname === scopePath || url.pathname === `${scopePath}index.html`)) await cache.put('./', res.clone());
+          // A newer online page can reference assets that this installed version does not have.
           return res;
         } catch {
           return (await cache.match('./')) ?? Response.error();
@@ -65,15 +69,16 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  if (url.pathname.includes('/assets/') || url.pathname.includes('/icons/') || url.pathname.endsWith('manifest.webmanifest')) {
+  if (path.startsWith('assets/') || path.startsWith('icons/') || path === 'manifest.webmanifest') {
     event.respondWith(
       (async () => {
-        const hit = await caches.match(req);
+        const cache = await caches.open(CACHE_NAME);
+        const hit = await cache.match(req);
         if (hit) return hit;
         const res = await fetch(req);
         if (res.ok) {
           const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy));
+          event.waitUntil(cache.put(req, copy));
         }
         return res;
       })(),
