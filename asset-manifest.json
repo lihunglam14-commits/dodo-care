@@ -1,0 +1,68 @@
+{
+  "index.html": {
+    "file": "assets/index-ChnuK9ng.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-DSO3Sd5J.css"
+    ],
+    "assets": [
+      "assets/home-start-BIFRqCWK.mp3",
+      "assets/preview-CAUQoLmQ.mp3",
+      "assets/dodo-logo-DON0URkt.png",
+      "assets/jockey-club-smart-teens-DUL6lxZn.svg",
+      "assets/lumos-BZgGEPGk.png",
+      "assets/jockey-club-charities-trust-CeZcf82E.svg",
+      "assets/yan-oi-tong-youth-space-CDDla--p.svg",
+      "assets/dodo-round-tc-Dnp5WuEk.woff2",
+      "assets/dodo-num-700-C0f2E6qT.woff2",
+      "assets/dodo-num-800-CxmodYHM.woff2",
+      "assets/activity-guides-DKR-sZh-.png"
+    ]
+  },
+  "src/assets/brand/activity-guides.png": {
+    "file": "assets/activity-guides-DKR-sZh-.png",
+    "src": "src/assets/brand/activity-guides.png"
+  },
+  "src/assets/brand/dodo-logo.png": {
+    "file": "assets/dodo-logo-DON0URkt.png",
+    "src": "src/assets/brand/dodo-logo.png"
+  },
+  "src/assets/fonts/dodo-num-700.woff2": {
+    "file": "assets/dodo-num-700-C0f2E6qT.woff2",
+    "src": "src/assets/fonts/dodo-num-700.woff2"
+  },
+  "src/assets/fonts/dodo-num-800.woff2": {
+    "file": "assets/dodo-num-800-CxmodYHM.woff2",
+    "src": "src/assets/fonts/dodo-num-800.woff2"
+  },
+  "src/assets/fonts/dodo-round-tc.woff2": {
+    "file": "assets/dodo-round-tc-Dnp5WuEk.woff2",
+    "src": "src/assets/fonts/dodo-round-tc.woff2"
+  },
+  "src/assets/guidance-serena/home-start.mp3": {
+    "file": "assets/home-start-BIFRqCWK.mp3",
+    "src": "src/assets/guidance-serena/home-start.mp3"
+  },
+  "src/assets/guidance-serena/preview.mp3": {
+    "file": "assets/preview-CAUQoLmQ.mp3",
+    "src": "src/assets/guidance-serena/preview.mp3"
+  },
+  "src/assets/partners/jockey-club-charities-trust.svg": {
+    "file": "assets/jockey-club-charities-trust-CeZcf82E.svg",
+    "src": "src/assets/partners/jockey-club-charities-trust.svg"
+  },
+  "src/assets/partners/jockey-club-smart-teens.svg": {
+    "file": "assets/jockey-club-smart-teens-DUL6lxZn.svg",
+    "src": "src/assets/partners/jockey-club-smart-teens.svg"
+  },
+  "src/assets/partners/lumos.png": {
+    "file": "assets/lumos-BZgGEPGk.png",
+    "src": "src/assets/partners/lumos.png"
+  },
+  "src/assets/partners/yan-oi-tong-youth-space.svg": {
+    "file": "assets/yan-oi-tong-youth-space-CDDla--p.svg",
+    "src": "src/assets/partners/yan-oi-tong-youth-space.svg"
+  }
+}
