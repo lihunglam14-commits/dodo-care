@@ -1,0 +1,1 @@
+import{f as e}from"./index-CrsOaY_S.js";function t(){return e()?`Weekly usage statistics are off.`:`每週使用統計目前未啟用。`}export{t};

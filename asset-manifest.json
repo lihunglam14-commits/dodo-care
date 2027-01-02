@@ -1,0 +1,654 @@
+{
+  "_ActivityEvents-Bsv50b4M.js": {
+    "file": "assets/ActivityEvents-Bsv50b4M.js",
+    "name": "ActivityEvents",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_activityGroups-B9A6_p3N.js",
+      "_external-link-DTmpaG8L.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js",
+      "src/logic/ngoSources.ts",
+      "_ResourceIcon-Bjp8zkJu.js"
+    ],
+    "css": [
+      "assets/ActivityEvents-HkHT9WEn.css"
+    ]
+  },
+  "_ActivityEvents-HkHT9WEn.css": {
+    "file": "assets/ActivityEvents-HkHT9WEn.css",
+    "src": "_ActivityEvents-HkHT9WEn.css"
+  },
+  "_CentreServiceInfo-DKE9GdoY.js": {
+    "file": "assets/CentreServiceInfo-DKE9GdoY.js",
+    "name": "CentreServiceInfo",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_map-pin-D_We1rhe.js",
+      "index.html",
+      "_centres-B3WB9Di2.js"
+    ]
+  },
+  "_ElderlyCaseworkRoute-Cvy_jioo.js": {
+    "file": "assets/ElderlyCaseworkRoute-Cvy_jioo.js",
+    "name": "ElderlyCaseworkRoute",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js"
+    ]
+  },
+  "_ResourceCard-D3_bA2o-.js": {
+    "file": "assets/ResourceCard-D3_bA2o-.js",
+    "name": "ResourceCard",
+    "imports": [
+      "_bookmark-BJRifyFl.js",
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_plainCard-C2eTcpob.js",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "_ServiceAreaNotice-BXzzez9M.js",
+      "_sections-Cp1esNYE.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "_ResourceGuide-B4FiiSny.js": {
+    "file": "assets/ResourceGuide-B4FiiSny.js",
+    "name": "ResourceGuide",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_external-link-DTmpaG8L.js",
+      "index.html"
+    ]
+  },
+  "_ResourceIcon-Bjp8zkJu.js": {
+    "file": "assets/ResourceIcon-Bjp8zkJu.js",
+    "name": "ResourceIcon",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_ServiceAreaNotice-BXzzez9M.js": {
+    "file": "assets/ServiceAreaNotice-BXzzez9M.js",
+    "name": "ServiceAreaNotice",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js",
+      "_ElderlyCaseworkRoute-Cvy_jioo.js"
+    ]
+  },
+  "_WeeklyPrivacy-D5dRuvzX.js": {
+    "file": "assets/WeeklyPrivacy-D5dRuvzX.js",
+    "name": "WeeklyPrivacy",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_activityGroups-B9A6_p3N.js": {
+    "file": "assets/activityGroups-B9A6_p3N.js",
+    "name": "activityGroups",
+    "imports": [
+      "index.html",
+      "_text-CLPdZ5GI.js",
+      "_hkDistricts-B06AbF4w.js"
+    ]
+  },
+  "_bookmark-BJRifyFl.js": {
+    "file": "assets/bookmark-BJRifyFl.js",
+    "name": "bookmark",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_calendar-days-CX1QQPIe.js": {
+    "file": "assets/calendar-days-CX1QQPIe.js",
+    "name": "calendar-days",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_centres-B3WB9Di2.js": {
+    "file": "assets/centres-B3WB9Di2.js",
+    "name": "centres",
+    "imports": [
+      "_text-CLPdZ5GI.js",
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_chevron-right-DxPaAvmx.js": {
+    "file": "assets/chevron-right-DxPaAvmx.js",
+    "name": "chevron-right",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_client-CZVtuk06.js": {
+    "file": "assets/client-CZVtuk06.js",
+    "name": "client",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_common-CXQOumC9.js": {
+    "file": "assets/common-CXQOumC9.js",
+    "name": "common",
+    "imports": [
+      "index.html",
+      "_text-CLPdZ5GI.js",
+      "_dates-DDv65872.js"
+    ],
+    "assets": [
+      "assets/home-start-BIFRqCWK.mp3",
+      "assets/preview-CAUQoLmQ.mp3"
+    ]
+  },
+  "_dates-DDv65872.js": {
+    "file": "assets/dates-DDv65872.js",
+    "name": "dates",
+    "imports": [
+      "index.html",
+      "_text-CLPdZ5GI.js"
+    ],
+    "dynamicImports": [
+      "src/i18n/en/resources.json"
+    ]
+  },
+  "_external-link-DTmpaG8L.js": {
+    "file": "assets/external-link-DTmpaG8L.js",
+    "name": "external-link",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_hkDistricts-B06AbF4w.js": {
+    "file": "assets/hkDistricts-B06AbF4w.js",
+    "name": "hkDistricts",
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_text-CLPdZ5GI.js"
+    ]
+  },
+  "_loader-circle-C26DXDiZ.js": {
+    "file": "assets/loader-circle-C26DXDiZ.js",
+    "name": "loader-circle",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_localityGroups-DEfKtUSa.js": {
+    "file": "assets/localityGroups-DEfKtUSa.js",
+    "name": "localityGroups",
+    "imports": [
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_map-pin-D_We1rhe.js": {
+    "file": "assets/map-pin-D_We1rhe.js",
+    "name": "map-pin",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_plainCard-C2eTcpob.js": {
+    "file": "assets/plainCard-C2eTcpob.js",
+    "name": "plainCard",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_rolldown-runtime-hePW80VL.js": {
+    "file": "assets/rolldown-runtime-hePW80VL.js",
+    "name": "rolldown-runtime"
+  },
+  "_script-BzfGI_V3.js": {
+    "file": "assets/script-BzfGI_V3.js",
+    "name": "script",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_sections-Cp1esNYE.js": {
+    "file": "assets/sections-Cp1esNYE.js",
+    "name": "sections",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_share-2-COey_HED.js": {
+    "file": "assets/share-2-COey_HED.js",
+    "name": "share-2",
+    "imports": [
+      "index.html"
+    ]
+  },
+  "_sourceLabels-9_BP057t.js": {
+    "file": "assets/sourceLabels-9_BP057t.js",
+    "name": "sourceLabels",
+    "imports": [
+      "index.html",
+      "_text-CLPdZ5GI.js",
+      "_dates-DDv65872.js"
+    ]
+  },
+  "_staffGuide-DYNFV5WM.js": {
+    "file": "assets/staffGuide-DYNFV5WM.js",
+    "name": "staffGuide"
+  },
+  "_text-CLPdZ5GI.js": {
+    "file": "assets/text-CLPdZ5GI.js",
+    "name": "text"
+  },
+  "_useVoiceInput--6wsNpg_.js": {
+    "file": "assets/useVoiceInput--6wsNpg_.js",
+    "name": "useVoiceInput",
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-CrsOaY_S.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js"
+    ],
+    "dynamicImports": [
+      "src/ui/FullApp.tsx"
+    ],
+    "css": [
+      "assets/index-DYubvrje.css"
+    ],
+    "assets": [
+      "assets/jockey-club-smart-teens-YohCFBiy.svg",
+      "assets/lumos-BZgGEPGk.png",
+      "assets/jockey-club-charities-trust-Cpd_t9lB.svg",
+      "assets/yan-oi-tong-youth-space-BzHRJBkL.svg",
+      "assets/dodo-logo-DON0URkt.png",
+      "assets/dodo-num-700-C0f2E6qT.woff2",
+      "assets/dodo-num-800-CxmodYHM.woff2",
+      "assets/tuen-mun-paper-CNNl2hhX.svg",
+      "assets/activity-guides-events-oXcYgeq-.webp",
+      "assets/activity-guides-benefits-B40TtHgI.webp"
+    ]
+  },
+  "src/assets/brand/activity-guides-benefits.webp": {
+    "file": "assets/activity-guides-benefits-B40TtHgI.webp",
+    "src": "src/assets/brand/activity-guides-benefits.webp"
+  },
+  "src/assets/brand/activity-guides-events.webp": {
+    "file": "assets/activity-guides-events-oXcYgeq-.webp",
+    "src": "src/assets/brand/activity-guides-events.webp"
+  },
+  "src/assets/brand/dodo-logo.png": {
+    "file": "assets/dodo-logo-DON0URkt.png",
+    "src": "src/assets/brand/dodo-logo.png"
+  },
+  "src/assets/fonts/dodo-num-700.woff2": {
+    "file": "assets/dodo-num-700-C0f2E6qT.woff2",
+    "src": "src/assets/fonts/dodo-num-700.woff2"
+  },
+  "src/assets/fonts/dodo-num-800.woff2": {
+    "file": "assets/dodo-num-800-CxmodYHM.woff2",
+    "src": "src/assets/fonts/dodo-num-800.woff2"
+  },
+  "src/assets/guidance-serena/home-start.mp3": {
+    "file": "assets/home-start-BIFRqCWK.mp3",
+    "src": "src/assets/guidance-serena/home-start.mp3"
+  },
+  "src/assets/guidance-serena/preview.mp3": {
+    "file": "assets/preview-CAUQoLmQ.mp3",
+    "src": "src/assets/guidance-serena/preview.mp3"
+  },
+  "src/assets/partners/lumos.png": {
+    "file": "assets/lumos-BZgGEPGk.png",
+    "src": "src/assets/partners/lumos.png"
+  },
+  "src/assets/partners/web/jockey-club-charities-trust.svg": {
+    "file": "assets/jockey-club-charities-trust-Cpd_t9lB.svg",
+    "src": "src/assets/partners/web/jockey-club-charities-trust.svg"
+  },
+  "src/assets/partners/web/jockey-club-smart-teens.svg": {
+    "file": "assets/jockey-club-smart-teens-YohCFBiy.svg",
+    "src": "src/assets/partners/web/jockey-club-smart-teens.svg"
+  },
+  "src/assets/partners/web/yan-oi-tong-youth-space.svg": {
+    "file": "assets/yan-oi-tong-youth-space-BzHRJBkL.svg",
+    "src": "src/assets/partners/web/yan-oi-tong-youth-space.svg"
+  },
+  "src/assets/tuen-mun-paper.svg": {
+    "file": "assets/tuen-mun-paper-CNNl2hhX.svg",
+    "src": "src/assets/tuen-mun-paper.svg"
+  },
+  "src/data/hkActivities.ts": {
+    "file": "assets/hkActivities-D59b78d9.js",
+    "name": "hkActivities",
+    "src": "src/data/hkActivities.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_text-CLPdZ5GI.js"
+    ]
+  },
+  "src/i18n/en/resources.json": {
+    "file": "assets/resources-CjP711gt.js",
+    "name": "resources",
+    "src": "src/i18n/en/resources.json",
+    "isDynamicEntry": true
+  },
+  "src/logic/ngoSources.ts": {
+    "file": "assets/ngoSources-DxwYVXI-.js",
+    "name": "ngoSources",
+    "src": "src/logic/ngoSources.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_text-CLPdZ5GI.js",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js"
+    ]
+  },
+  "src/ui/AboutScreen.tsx": {
+    "file": "assets/AboutScreen-B43uBsxd.js",
+    "name": "AboutScreen",
+    "src": "src/ui/AboutScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_WeeklyPrivacy-D5dRuvzX.js"
+    ]
+  },
+  "src/ui/ActivityCentresScreen.tsx": {
+    "file": "assets/ActivityCentresScreen-DRXKpoN9.js",
+    "name": "ActivityCentresScreen",
+    "src": "src/ui/ActivityCentresScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js",
+      "src/logic/ngoSources.ts",
+      "_localityGroups-DEfKtUSa.js"
+    ]
+  },
+  "src/ui/BenefitsScreen.tsx": {
+    "file": "assets/BenefitsScreen-Bo-Byx4c.js",
+    "name": "BenefitsScreen",
+    "src": "src/ui/BenefitsScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_activityGroups-B9A6_p3N.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_external-link-DTmpaG8L.js",
+      "_ResourceGuide-B4FiiSny.js",
+      "index.html",
+      "_text-CLPdZ5GI.js",
+      "_dates-DDv65872.js",
+      "_plainCard-C2eTcpob.js",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/BrowseScreen.tsx": {
+    "file": "assets/BrowseScreen-CTkiPO6a.js",
+    "name": "BrowseScreen",
+    "src": "src/ui/BrowseScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_activityGroups-B9A6_p3N.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_loader-circle-C26DXDiZ.js",
+      "index.html",
+      "src/data/hkActivities.ts",
+      "_hkDistricts-B06AbF4w.js",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js",
+      "src/logic/ngoSources.ts",
+      "_plainCard-C2eTcpob.js",
+      "_client-CZVtuk06.js",
+      "_ElderlyCaseworkRoute-Cvy_jioo.js",
+      "_sections-Cp1esNYE.js",
+      "_ResourceCard-D3_bA2o-.js",
+      "_ActivityEvents-Bsv50b4M.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/CentresScreen.tsx": {
+    "file": "assets/CentresScreen-HXioWKJT.js",
+    "name": "CentresScreen",
+    "src": "src/ui/CentresScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_calendar-days-CX1QQPIe.js",
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_external-link-DTmpaG8L.js",
+      "_CentreServiceInfo-DKE9GdoY.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js",
+      "src/logic/ngoSources.ts",
+      "_localityGroups-DEfKtUSa.js",
+      "_ElderlyCaseworkRoute-Cvy_jioo.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/CheckResult.tsx": {
+    "file": "assets/CheckResult-DMUXsh6e.js",
+    "name": "CheckResult",
+    "src": "src/ui/CheckResult.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_bookmark-BJRifyFl.js",
+      "_common-CXQOumC9.js",
+      "_ResourceGuide-B4FiiSny.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_script-BzfGI_V3.js",
+      "src/ui/ResourceDetail.tsx",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/DistrictItemDetail.tsx": {
+    "file": "assets/DistrictItemDetail-DeMS7TRN.js",
+    "name": "DistrictItemDetail",
+    "src": "src/ui/DistrictItemDetail.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_hkDistricts-B06AbF4w.js",
+      "src/ui/PlainDetail.tsx"
+    ]
+  },
+  "src/ui/FullApp.tsx": {
+    "file": "assets/FullApp-Dxf8mX-r.js",
+    "name": "FullApp",
+    "src": "src/ui/FullApp.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_useVoiceInput--6wsNpg_.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_client-CZVtuk06.js",
+      "_sections-Cp1esNYE.js"
+    ],
+    "dynamicImports": [
+      "src/ui/AboutScreen.tsx",
+      "src/ui/ActivityCentresScreen.tsx",
+      "src/ui/BenefitsScreen.tsx",
+      "src/ui/BrowseScreen.tsx",
+      "src/ui/CentresScreen.tsx",
+      "src/ui/CheckResult.tsx",
+      "src/ui/DistrictItemDetail.tsx",
+      "src/ui/OfficialSourcesScreen.tsx",
+      "src/ui/PlainDetail.tsx",
+      "src/ui/PrintSheet.tsx",
+      "src/ui/QuestionScreen.tsx",
+      "src/ui/ResourceDetail.tsx",
+      "src/ui/ResultsScreen.tsx",
+      "src/ui/SettingsScreen.tsx",
+      "src/ui/TrustScreen.tsx",
+      "src/logic/ngoSources.ts",
+      "_hkDistricts-B06AbF4w.js",
+      "src/data/hkActivities.ts"
+    ]
+  },
+  "src/ui/OfficialSourcesScreen.tsx": {
+    "file": "assets/OfficialSourcesScreen-Bo4sZ1BB.js",
+    "name": "OfficialSourcesScreen",
+    "src": "src/ui/OfficialSourcesScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_activityGroups-B9A6_p3N.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_external-link-DTmpaG8L.js",
+      "_CentreServiceInfo-DKE9GdoY.js",
+      "index.html",
+      "_text-CLPdZ5GI.js",
+      "_centres-B3WB9Di2.js",
+      "src/logic/ngoSources.ts",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "_ActivityEvents-Bsv50b4M.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/PlainDetail.tsx": {
+    "file": "assets/PlainDetail-B0khBPW1.js",
+    "name": "PlainDetail",
+    "src": "src/ui/PlainDetail.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_bookmark-BJRifyFl.js",
+      "_common-CXQOumC9.js",
+      "_external-link-DTmpaG8L.js",
+      "_map-pin-D_We1rhe.js",
+      "_share-2-COey_HED.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_plainCard-C2eTcpob.js",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "_sourceLabels-9_BP057t.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/PrintSheet.tsx": {
+    "file": "assets/PrintSheet-XN6cOmZN.js",
+    "name": "PrintSheet",
+    "src": "src/ui/PrintSheet.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_common-CXQOumC9.js",
+      "_share-2-COey_HED.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_script-BzfGI_V3.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/QuestionScreen.tsx": {
+    "file": "assets/QuestionScreen-Dkk0hG-S.js",
+    "name": "QuestionScreen",
+    "src": "src/ui/QuestionScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "_useVoiceInput--6wsNpg_.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_localityGroups-DEfKtUSa.js",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "src/ui/FullApp.tsx",
+      "_staffGuide-DYNFV5WM.js"
+    ]
+  },
+  "src/ui/ResourceDetail.tsx": {
+    "file": "assets/ResourceDetail-CTy7AKdw.js",
+    "name": "ResourceDetail",
+    "src": "src/ui/ResourceDetail.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_bookmark-BJRifyFl.js",
+      "_calendar-days-CX1QQPIe.js",
+      "_common-CXQOumC9.js",
+      "_external-link-DTmpaG8L.js",
+      "_loader-circle-C26DXDiZ.js",
+      "_map-pin-D_We1rhe.js",
+      "_useVoiceInput--6wsNpg_.js",
+      "_ResourceGuide-B4FiiSny.js",
+      "index.html",
+      "_dates-DDv65872.js",
+      "_centres-B3WB9Di2.js",
+      "_plainCard-C2eTcpob.js",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "_client-CZVtuk06.js",
+      "_ServiceAreaNotice-BXzzez9M.js",
+      "_script-BzfGI_V3.js",
+      "_sourceLabels-9_BP057t.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/ResultsScreen.tsx": {
+    "file": "assets/ResultsScreen-DB2UWg73.js",
+    "name": "ResultsScreen",
+    "src": "src/ui/ResultsScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "_chevron-right-DxPaAvmx.js",
+      "index.html",
+      "_text-CLPdZ5GI.js",
+      "_dates-DDv65872.js",
+      "_ResourceIcon-Bjp8zkJu.js",
+      "_ResourceCard-D3_bA2o-.js",
+      "src/ui/FullApp.tsx",
+      "_staffGuide-DYNFV5WM.js"
+    ]
+  },
+  "src/ui/SettingsScreen.tsx": {
+    "file": "assets/SettingsScreen-99iCADww.js",
+    "name": "SettingsScreen",
+    "src": "src/ui/SettingsScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_WeeklyPrivacy-D5dRuvzX.js",
+      "src/ui/FullApp.tsx"
+    ]
+  },
+  "src/ui/TrustScreen.tsx": {
+    "file": "assets/TrustScreen-DEPJcmaI.js",
+    "name": "TrustScreen",
+    "src": "src/ui/TrustScreen.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_common-CXQOumC9.js",
+      "index.html",
+      "_dates-DDv65872.js"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+import{pt as e,vt as t}from"./common-CXQOumC9.js";import{f as n}from"./index-CrsOaY_S.js";import{p as r}from"./dates-DDv65872.js";function i(e){return n()&&r.sections[e.id]||{label:e.label,hint:e.hint}}function a(r){let a=e.find(e=>e.match(r));return a?i(a).label:n()?``:t(r)}export{i as n,a as t};
